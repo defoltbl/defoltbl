@@ -6,7 +6,7 @@
 
 MSc in Computer Science (with Honours) · research presented at two international conferences
 
-<sub>Prague / Mladá Boleslav, Czech Republic · open to junior roles – on-site, hybrid or remote</sub>
+<sub>Prague / Czech Republic</sub>
 
 <br>
 
